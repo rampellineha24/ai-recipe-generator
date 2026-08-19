@@ -1,0 +1,163 @@
+/* ================================
+   GLOBAL STYLES
+================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Helvetica,
+    Arial,
+    sans-serif;
+
+  background: #f8fafc;
+  color: #1f2937;
+
+  min-width: 320px;
+}
+
+a {
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+::selection {
+  background: #6366f1;
+  color: white;
+}
+
+/* Smooth page appearance */
+
+#root {
+  min-height: 100vh;
+}
+
+/* ================================
+   SCROLLBAR
+================================ */
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* ================================
+   FORM ELEMENTS
+================================ */
+
+.form-control,
+.form-select {
+  border-radius: 12px;
+  border: 1px solid #dbe1ea;
+  padding: 12px 15px;
+  transition: all 0.2s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.12);
+}
+
+/* ================================
+   BUTTONS
+================================ */
+
+.btn {
+  border-radius: 10px;
+  font-weight: 600;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  border: none;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #4f46e5, #4338ca);
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.25);
+}
+
+/* ================================
+   CARDS
+================================ */
+
+.card {
+  border-radius: 18px;
+}
+
+.shadow {
+  box-shadow:
+    0 10px 30px rgba(15, 23, 42, 0.08) !important;
+}
+
+/* ================================
+   BADGES
+================================ */
+
+.badge {
+  border-radius: 999px;
+  padding: 7px 12px;
+  font-weight: 600;
+}
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 768px) {
+  body {
+    font-size: 15px;
+  }
+
+  .container {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+}
+
+@media (max-width: 576px) {
+  .btn-lg {
+    width: 100%;
+  }
+}

@@ -1,0 +1,770 @@
+/* ==================================================
+   AI RECIPE GENERATOR - MAIN APP STYLES
+================================================== */
+
+
+/* ==================================================
+   NAVBAR
+================================================== */
+
+.app-navbar {
+  background: linear-gradient(
+    135deg,
+    #111827,
+    #1e1b4b
+  );
+
+  box-shadow:
+    0 4px 20px rgba(15, 23, 42, 0.15);
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.app-navbar .navbar-brand {
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+}
+
+.app-navbar .nav-btn {
+  border-radius: 10px;
+  font-weight: 600;
+  padding: 9px 16px;
+}
+
+
+/* ==================================================
+   HOME PAGE
+================================================== */
+
+.home-page {
+  min-height: calc(100vh - 72px);
+
+  display: flex;
+  align-items: center;
+
+  background:
+    radial-gradient(
+      circle at 20% 20%,
+      rgba(99, 102, 241, 0.12),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 80% 80%,
+      rgba(236, 72, 153, 0.10),
+      transparent 30%
+    ),
+    #f8fafc;
+}
+
+.home-content {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.home-icon {
+  font-size: 5rem;
+  margin-bottom: 20px;
+  animation: floatIcon 3s ease-in-out infinite;
+}
+
+@keyframes floatIcon {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.home-title {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 900;
+
+  background: linear-gradient(
+    135deg,
+    #4f46e5,
+    #9333ea,
+    #ec4899
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  background-clip: text;
+
+  margin-bottom: 20px;
+}
+
+.home-subtitle {
+  font-size: 1.25rem;
+  color: #64748b;
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.7;
+}
+
+.home-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 35px;
+}
+
+.home-buttons .btn {
+  min-width: 190px;
+  padding: 13px 24px;
+}
+
+
+/* ==================================================
+   PAGE HEADER
+================================================== */
+
+.page-header {
+  text-align: center;
+  padding: 55px 20px 35px;
+}
+
+.page-header h1 {
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.page-header p {
+  color: #64748b;
+  font-size: 1.1rem;
+}
+
+
+/* ==================================================
+   GENERATE PAGE
+================================================== */
+
+.generate-page {
+  min-height: calc(100vh - 72px);
+  background:
+    linear-gradient(
+      180deg,
+      #f8fafc 0%,
+      #eef2ff 100%
+    );
+
+  padding-bottom: 70px;
+}
+
+.generate-container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.generate-hero {
+  text-align: center;
+  padding: 50px 20px 30px;
+}
+
+.generate-hero-icon {
+  font-size: 4.5rem;
+  margin-bottom: 15px;
+}
+
+.generate-hero h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  color: #111827;
+}
+
+.generate-hero p {
+  color: #64748b;
+  font-size: 1.1rem;
+}
+
+
+/* ==================================================
+   GENERATE FORM CARD
+================================================== */
+
+.generate-card {
+  background: white;
+
+  border-radius: 22px;
+
+  padding: 35px;
+
+  box-shadow:
+    0 15px 45px rgba(15, 23, 42, 0.10);
+
+  border: 1px solid #e5e7eb;
+}
+
+.generate-card label {
+  font-weight: 700;
+  margin-bottom: 9px;
+}
+
+.generate-card textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.generate-card .form-control,
+.generate-card .form-select {
+  min-height: 52px;
+}
+
+
+/* ==================================================
+   GENERATE BUTTON
+================================================== */
+
+.generate-button {
+  width: 100%;
+  min-height: 58px;
+
+  font-size: 1.15rem;
+  font-weight: 700;
+
+  border-radius: 14px;
+
+  margin-top: 25px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #6366f1,
+      #7c3aed
+    );
+
+  border: none;
+
+  color: white;
+
+  box-shadow:
+    0 8px 20px rgba(99, 102, 241, 0.25);
+}
+
+.generate-button:hover {
+  background:
+    linear-gradient(
+      135deg,
+      #4f46e5,
+      #6d28d9
+    );
+}
+
+
+/* ==================================================
+   RECIPE RESULT
+================================================== */
+
+.recipe-result {
+  margin-top: 40px;
+
+  background: white;
+
+  border-radius: 22px;
+
+  padding: 35px;
+
+  box-shadow:
+    0 15px 45px rgba(15, 23, 42, 0.10);
+
+  border: 1px solid #e5e7eb;
+}
+
+.recipe-title {
+  font-size: clamp(1.8rem, 4vw, 2.7rem);
+  font-weight: 900;
+  color: #111827;
+}
+
+.recipe-description {
+  color: #64748b;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+
+/* ==================================================
+   RECIPE SECTIONS
+================================================== */
+
+.recipe-section {
+  margin-top: 35px;
+}
+
+.recipe-section-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 18px;
+}
+
+
+/* ==================================================
+   INGREDIENT LIST
+================================================== */
+
+.ingredient-list {
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.ingredient-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px 18px;
+
+  border-bottom: 1px solid #e5e7eb;
+
+  background: #fff;
+}
+
+.ingredient-item:last-child {
+  border-bottom: none;
+}
+
+.ingredient-name {
+  font-weight: 600;
+}
+
+.ingredient-quantity {
+  font-weight: 700;
+  color: #4f46e5;
+}
+
+
+/* ==================================================
+   INSTRUCTIONS
+================================================== */
+
+.instruction-list {
+  padding: 0;
+  margin: 0;
+
+  list-style: none;
+
+  counter-reset: recipe-step;
+}
+
+.instruction-item {
+  counter-increment: recipe-step;
+
+  position: relative;
+
+  padding: 20px 20px 20px 70px;
+
+  border-bottom: 1px solid #e5e7eb;
+
+  line-height: 1.7;
+}
+
+.instruction-item::before {
+  content: counter(recipe-step);
+
+  position: absolute;
+
+  left: 18px;
+  top: 17px;
+
+  width: 36px;
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #eef2ff;
+  color: #4f46e5;
+
+  font-weight: 800;
+}
+
+
+/* ==================================================
+   NUTRITION
+================================================== */
+
+.nutrition-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 15px;
+}
+
+.nutrition-card {
+  padding: 20px;
+
+  text-align: center;
+
+  background: #f8fafc;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 15px;
+}
+
+.nutrition-label {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.nutrition-value {
+  font-size: 1.25rem;
+  font-weight: 800;
+
+  color: #4f46e5;
+
+  margin-top: 5px;
+}
+
+
+/* ==================================================
+   COOKING TIPS
+================================================== */
+
+.tips-list {
+  list-style: none;
+  padding: 0;
+}
+
+.tip-item {
+  padding: 15px 18px;
+
+  background: #fffbeb;
+
+  border-left: 4px solid #f59e0b;
+
+  border-radius: 8px;
+
+  margin-bottom: 10px;
+
+  color: #78350f;
+}
+
+
+/* ==================================================
+   DASHBOARD
+================================================== */
+
+.dashboard-page {
+  min-height: calc(100vh - 72px);
+
+  background: #f8fafc;
+
+  padding-bottom: 70px;
+}
+
+.dashboard-header {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 20px;
+
+  padding: 40px 0 25px;
+}
+
+.dashboard-header h1 {
+  font-weight: 900;
+}
+
+.dashboard-header p {
+  color: #64748b;
+}
+
+
+/* ==================================================
+   RECIPE CARDS
+================================================== */
+
+.recipe-card {
+  height: 100%;
+
+  background: white;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 18px;
+
+  padding: 22px;
+
+  box-shadow:
+    0 8px 25px rgba(15, 23, 42, 0.06);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.recipe-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 18px 35px rgba(15, 23, 42, 0.12);
+}
+
+.recipe-card h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.recipe-card p {
+  color: #64748b;
+}
+
+
+/* ==================================================
+   AUTH PAGES
+================================================== */
+
+.auth-page {
+  min-height: calc(100vh - 72px);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px 20px;
+
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(99, 102, 241, 0.12),
+      transparent 35%
+    ),
+    #f8fafc;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 470px;
+
+  background: white;
+
+  border-radius: 22px;
+
+  padding: 38px;
+
+  border: 1px solid #e5e7eb;
+
+  box-shadow:
+    0 20px 50px rgba(15, 23, 42, 0.10);
+}
+
+.auth-card h1 {
+  font-weight: 900;
+  text-align: center;
+}
+
+.auth-card .subtitle {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+
+/* ==================================================
+   RECIPE DETAILS
+================================================== */
+
+.recipe-details-page {
+  min-height: calc(100vh - 72px);
+
+  background: #f8fafc;
+
+  padding: 50px 0 70px;
+}
+
+.recipe-details-card {
+  background: white;
+
+  border-radius: 22px;
+
+  padding: 40px;
+
+  border: 1px solid #e5e7eb;
+
+  box-shadow:
+    0 15px 45px rgba(15, 23, 42, 0.08);
+}
+
+
+/* ==================================================
+   FOOTER
+================================================== */
+
+.app-footer {
+  background: #111827;
+
+  color: #cbd5e1;
+
+  padding: 25px 20px;
+
+  text-align: center;
+
+  margin-top: auto;
+}
+
+.app-footer strong {
+  color: white;
+}
+
+
+/* ==================================================
+   LOADING
+================================================== */
+
+.loading-container {
+  min-height: 300px;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+}
+
+.loading-spinner {
+  width: 45px;
+  height: 45px;
+
+  border: 4px solid #e0e7ff;
+  border-top-color: #6366f1;
+
+  border-radius: 50%;
+
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* ==================================================
+   ALERTS
+================================================== */
+
+.custom-alert {
+  border-radius: 12px;
+
+  border: none;
+
+  padding: 14px 18px;
+
+  font-weight: 600;
+}
+
+
+/* ==================================================
+   RESPONSIVE DESIGN
+================================================== */
+
+@media (max-width: 992px) {
+  .nutrition-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+
+  .app-navbar .navbar-brand {
+    font-size: 1.05rem;
+  }
+
+  .app-navbar .nav-btn {
+    padding: 7px 10px;
+    font-size: 0.9rem;
+  }
+
+  .generate-card,
+  .recipe-result,
+  .recipe-details-card,
+  .auth-card {
+    padding: 25px;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nutrition-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+  .home-content {
+    padding: 50px 15px;
+  }
+
+  .home-icon {
+    font-size: 4rem;
+  }
+}
+
+@media (max-width: 576px) {
+
+  .app-navbar .container {
+    flex-wrap: wrap;
+  }
+
+  .app-navbar .d-flex {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .app-navbar .nav-btn {
+    flex: 1;
+  }
+
+  .generate-hero {
+    padding-top: 35px;
+  }
+
+  .generate-card,
+  .recipe-result,
+  .recipe-details-card,
+  .auth-card {
+    padding: 20px;
+    border-radius: 16px;
+  }
+
+  .nutrition-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .instruction-item {
+    padding-left: 60px;
+  }
+
+  .home-buttons {
+    flex-direction: column;
+  }
+
+  .home-buttons .btn {
+    width: 100%;
+  }
+}
