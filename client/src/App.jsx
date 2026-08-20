@@ -27,21 +27,15 @@ function App() {
 
   return (
     <BrowserRouter>
-
       {/* ================= NAVBAR ================= */}
 
       <nav className="navbar navbar-dark app-navbar">
         <div className="container">
-
-          <Link
-            to="/"
-            className="navbar-brand"
-          >
+          <Link to="/" className="navbar-brand">
             🍳 AI Recipe Generator
           </Link>
 
           <div className="d-flex align-items-center gap-2">
-
             {token ? (
               <>
                 <Link
@@ -82,47 +76,38 @@ function App() {
                 </Link>
               </>
             )}
-
           </div>
-
         </div>
       </nav>
-
 
       {/* ================= ROUTES ================= */}
 
       <Routes>
-
-        {/* HOME */}
+        {/* ================= HOME ================= */}
 
         <Route
           path="/"
           element={
             <main className="home-page">
-
               <div className="home-content">
-
-                <div className="home-icon">
-                  🍳
-                </div>
+                <div className="home-icon">🍳</div>
 
                 <h1 className="home-title">
                   AI Recipe Generator
                 </h1>
 
                 <p className="home-subtitle">
-                  Create delicious recipes instantly
-                  using your available ingredients and
-                  personal preferences.
+                  Create delicious recipes instantly using
+                  your available ingredients and personal
+                  preferences.
                 </p>
 
                 <p className="text-muted mt-3">
-                  Powered by React, Node.js, MongoDB
-                  and Google Gemini AI.
+                  Powered by React, Node.js, MongoDB and
+                  Google Gemini AI.
                 </p>
 
                 <div className="home-buttons">
-
                   {token ? (
                     <>
                       <Link
@@ -156,51 +141,39 @@ function App() {
                       </Link>
                     </>
                   )}
-
                 </div>
-
               </div>
-
             </main>
           }
         />
 
-
-        {/* REGISTER */}
+        {/* ================= REGISTER ================= */}
 
         <Route
           path="/register"
           element={
             token ? (
-              <Navigate
-                to="/dashboard"
-                replace
-              />
+              <Navigate to="/dashboard" replace />
             ) : (
               <Register />
             )
           }
         />
 
-
-        {/* LOGIN */}
+        {/* ================= LOGIN ================= */}
 
         <Route
           path="/login"
           element={
             token ? (
-              <Navigate
-                to="/dashboard"
-                replace
-              />
+              <Navigate to="/dashboard" replace />
             ) : (
               <Login />
             )
           }
         />
 
-
-        {/* GENERATE */}
+        {/* ================= GENERATE ================= */}
 
         <Route
           path="/generate"
@@ -208,16 +181,12 @@ function App() {
             token ? (
               <GenerateRecipe />
             ) : (
-              <Navigate
-                to="/login"
-                replace
-              />
+              <Navigate to="/login" replace />
             )
           }
         />
 
-
-        {/* DASHBOARD */}
+        {/* ================= DASHBOARD ================= */}
 
         <Route
           path="/dashboard"
@@ -225,16 +194,12 @@ function App() {
             token ? (
               <Dashboard />
             ) : (
-              <Navigate
-                to="/login"
-                replace
-              />
+              <Navigate to="/login" replace />
             )
           }
         />
 
-
-        {/* RECIPE DETAILS */}
+        {/* ================= RECIPE DETAILS ================= */}
 
         <Route
           path="/recipe/:id"
@@ -242,65 +207,45 @@ function App() {
             token ? (
               <RecipeDetails />
             ) : (
-              <Navigate
-                to="/login"
-                replace
-              />
+              <Navigate to="/login" replace />
             )
           }
         />
-<Route
-  path="/edit/:id"
-  element={
-    token ? (
-      <EditRecipe />
-    ) : (
-      <Navigate
-        to="/login"
-        replace
-      />
-    )
-  }
-/>
-        
 
-        {/* UNKNOWN ROUTE */}
+        {/* ================= EDIT RECIPE ================= */}
 
         <Route
-          path="*"
+          path="/edit/:id"
           element={
-            <Navigate
-              to="/"
-              replace
-            />
+            token ? (
+              <EditRecipe />
+            ) : (
+              <Navigate to="/login" replace />
+            )
           }
         />
 
-      </Routes>
+        {/* ================= UNKNOWN ROUTE ================= */}
 
+        <Route
+          path="*"
+          element={<Navigate to="/" replace />}
+        />
+      </Routes>
 
       {/* ================= FOOTER ================= */}
 
       <footer className="app-footer">
-
         <div className="container">
-
           <div>
-            <strong>
-              🍳 AI Recipe Generator
-            </strong>
+            <strong>🍳 AI Recipe Generator</strong>
           </div>
 
           <small>
-            © 2026 AI Recipe Generator
-            {" | "}
-            MERN Stack + Gemini AI
+            © 2026 AI Recipe Generator | MERN Stack + Gemini AI
           </small>
-
         </div>
-
       </footer>
-
     </BrowserRouter>
   );
 }
